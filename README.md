@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Raniely
+* 🎯 Starting my journey in Cybersecurity
+* 💻 Learning from scratch about networks, systems, and security
+* 🚀 Constantly improving
 
-<!--
-**hackedbyrany/hackedbyrany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🛡️ About me
+I’m currently starting my studies in **Cybersecurity (Information Security)**.
+I’m still learning the fundamentals, but I’m committed to growing and building a career in this field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 📚 Currently Learning
+* 🌐 Basic networking concepts (internet, IP, etc.)
+* 💻 Introduction to Linux
+* 🔐 Basic security concepts
+* 🧠 Programming logic
+
+---
+## 🧪 Where I Practice
+* TryHackMe (beginner)
+* YouTube and online courses
+
+---
+## 📈 My Goals
+* Build a strong foundation in technology
+* Learn by doing and document my progress
+* Create my first security-related projects
+
+---
+## 💻 Projects
+🔧 Coming soon...
+(This section will be updated as I learn)
+
+---
+## 🧠 My Journey
+I’m documenting everything I learn here on GitHub, step by step.
+
+---
+## 🎯 Objective
+To become a cybersecurity professional in the future.
+
+---
